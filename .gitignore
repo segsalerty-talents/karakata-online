@@ -4,7 +4,6 @@ node_modules
 
 
 # local env files
-.env.local
 .env.*.local
 
 # Log files
@@ -15,7 +14,6 @@ pnpm-debug.log*
 
 # Editor directories and files
 .idea
-.vscode
 *.suo
 *.ntvs*
 *.njsproj
@@ -23,3 +21,4 @@ pnpm-debug.log*
 *.sw?
 .prettierrc
 *.DS_Store
+config.bat
